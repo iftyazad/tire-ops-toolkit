@@ -90,6 +90,21 @@ In the fictional example, two suppliers reach the same base price even though
 only one quote includes a fee. The report preserves both references and flags
 offers that use a different unit or currency.
 
+## Item crosswalk
+
+Use [Verify Item Crosswalk](.claude/skills/verify-item-crosswalk/SKILL.md) when a
+supplier line needs an exact master item ID. The comparison uses size, load,
+speed and other variant details. Unresolved rows keep their source line number
+and can show nearby variants for review.
+
+```sh
+cd .claude/skills/verify-item-crosswalk
+python scripts/verify_crosswalk.py examples/master.csv examples/inbound.csv
+```
+
+The example includes a unique match, a speed-rating mismatch and a missing
+speed rating. Open this repository in Claude Code to use `/verify-item-crosswalk`.
+
 ## Tests
 
 ```sh

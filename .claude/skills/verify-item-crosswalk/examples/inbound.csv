@@ -1,0 +1,4 @@
+line_id,brand,model,size,load_index,speed_rating,load_range,service_type,sidewall
+01,Sample Tread,Trail Road,215 / 55 R17,94,V,XL,Passenger,Black
+02,Sample Tread,Trail Road,215/55R17,94,H,XL,Passenger,Black
+03,Sample Tread,Trail Road,215/55R17,94,,XL,Passenger,Black
